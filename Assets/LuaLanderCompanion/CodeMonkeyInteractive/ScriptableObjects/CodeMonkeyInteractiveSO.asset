@@ -57,8 +57,8 @@ MonoBehaviour:
   lectureListSO: {fileID: 11400000, guid: c1af4d7cadebe754fa5ac3880e0890f9, type: 2}
   defaultScene: {fileID: 102900000, guid: bb81c32a07e112643ac0b41e5f2d830a, type: 3}
   activeExerciseSO: {fileID: 0}
-  lastSelectedLectureSO: {fileID: 11400000, guid: 96a3684436b1f0241aec254c2bb1b763, type: 2}
-  checkedLastUpdateTimestamp: 1798120123
+  lastSelectedLectureSO: {fileID: 11400000, guid: 56d4ec8d7ce84784a8e31d9bf021581b, type: 2}
+  checkedLastUpdateTimestamp: 1798468651
   lastUpdateVersion: 1.04
   lastQOTDResponse:
     questionId: 365
@@ -83,7 +83,7 @@ MonoBehaviour:
     answerC: 2 ticks at once
     answerD: 
     answerE: 
-  lastQotdTimestamp: 1798120123
+  lastQotdTimestamp: 1798468651
   websiteLatestMessage:
     text: 'Hi there!
 
@@ -99,22 +99,22 @@ MonoBehaviour:
 
       Join the <b>Private Discord</b> and <b>Weekly Private Livestreams</b>
       where I''m there to answer any questions you have.<br><a href=''https://cmonkey.co/lualanderprivate''>https://cmonkey.co/lualanderprivate</a>'
-  websiteLatestMessageTimestamp: 1798120123
+  websiteLatestMessageTimestamp: 1798468651
   websiteDynamicMessage:
     text: <u>Fresh Assets on Sale!</u>
     url: https://cmonkey.co/unityassetstore
-  websiteDynamicMessageTimestamp: 1798120123
+  websiteDynamicMessageTimestamp: 1798468651
   websiteLatestVideos:
     videos:
+    - youTubeId: rqXBfNmrJy8
+      title: How Steamworks ACTUALLY works!
+    - youTubeId: sjPQdhZ1C-U
+      title: TOP 10 NEW Systems and Tools DECEMBER 2026! | Unity Asset Store
     - youTubeId: 8hgptynuL7Q
       title: OpenAI SOLVED AI Game Development? (GPT-Ada)
     - youTubeId: 42nANeYph2I
       title: Will AI KILL Game Engines? (Unity, Unreal, Godot?)
-    - youTubeId: 6cT04NZPezc
-      title: Why AI Game Dev is less of a revolution than it seems
-    - youTubeId: -oNkGEUtLsU
-      title: This Game Dev AI does what NO OTHER can do!
-  websiteLatestVideosTimestamp: 1798120123
+  websiteLatestVideosTimestamp: 1798468651
   lastChatAIQuestionAsked: Is Unity good for making 2D games?
   lastChatAIQuestionAnswer: 'Unity is great for making 2D games! It provides a wide
     range of tools and features specifically designed for 2D game development. Unity''s
